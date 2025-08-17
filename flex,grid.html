@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>grid flex</title>
+    <link rel="stylesheet" href="psycho.css">
+</head>
+<body>
+    <header><h1>My  Awesome  Website</h1></header>
+    <div id="ex"><a href="" style="color: white;text-decoration: none;">Home</a>
+         <a href=""style="color: white;text-decoration: none;">About</a>
+        <a href=""style="color: white;text-decoration: none;">Services</a>
+        <a href=""style="color: white;text-decoration: none;">Contact</a></div>
+    <div id="main">
+       <div id="section">
+        <h1>Welcome to our page! created by snl</h2>
+         <p>This is the main content section of our basic web layout. We are using CSS Flexbox to arrange the different parts of this page. Flexbox is a one-dimensional layout method for arranging items in rows or columns.
+         </p>
+        <p>It's designed to distribute space among items in a container, even when their size is unknown or dynamic (hence "flex") This makes it ideal for creating responsive designs.</p>
+       <h1>Key Flexbox Properties:</h1>
+       <ul>
+      <li>display: flex; Initializes a flex container</li>
+      <li>flex-direction: Defines the main axis (row, column)</li>
+     <li>Justify-content: Aligns items along the main axos</li>
+     <li>align-items Aligns items along the cross axis</li>
+     <li>flex-grow, flex-shrink, flex-basis Control item sizing within the flex container</li>
+     </ul>
+       <p>Try resizing your browser window to see how the layout adapts, especially on smaller screens where the main content and sidebar will stack vertically</p>
+  </div>
+    <div id="aside"><p style="color:green;"><b>Sidebar</b></p><hr>
+           <p>this is a sidebar area.it cantains navigation links,advertisements,or supplementryinformation.</p>
+           <li> News.</li><li>Popular posts.</li><li>Arichevs</li>
+           <p>Flexbox makes it esay to manage the distribution of space between the main content and thi sidebar.</p>
+        </div>
+    </div>
+    <footer>&copy;2024 Basic Flexbox Layout.All rights reserved.@snl</footer>
+
+    <h1>Grid Columns & Grid Rows(items placement and Spanning) </h1><hr>
+    <p>These Properties are applied to individual grid items to control position and how many rows/columns they span.</p>
+    <div id="grid">
+     <div class="class item1">items 1(Col1/3)</div>
+     <div class="class item2">items 2(Row2/4)</div>
+     <div class="class item3">items 3(col3,Row 1)</div>
+     <div class="class item4">items 4(col2/span2,Row 3)</div>
+     <div class="class item5">items 5(col1,Row 4/span1)</div>
+     <div class="class item6">items 6</div>
+     <div class="class item7">items 7</div>
+     <div class="class item8">items 8</div>
+     <div class="class item9">items 9</div>
+    </div>
+</body>
+</html>
